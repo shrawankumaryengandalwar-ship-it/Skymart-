@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SkyMart</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f1f3f6;
+    }
+
+    /* Navbar */
+    .navbar{
+      background:#2874f0;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    .search-box{
+      width:50%;
+      display:flex;
+    }
+
+    .search-box input{
+      width:100%;
+      padding:10px;
+      border:none;
+      border-radius:4px 0 0 4px;
+    }
+
+    .search-box button{
+      padding:10px 20px;
+      border:none;
+      background:orange;
+      color:white;
+      border-radius:0 4px 4px 0;
+      cursor:pointer;
+    }
+
+    .menu{
+      display:flex;
+      gap:20px;
+      font-size:18px;
+    }
+
+    /* Hero Section */
+    .hero{
+      background:url('https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop') center/cover;
+      height:350px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:50px;
+      background:rgba(0,0,0,0.5);
+      padding:20px;
+      border-radius:10px;
+    }
+
+    /* Products */
+    .products{
+      padding:40px;
+    }
+
+    .products h2{
+      margin-bottom:20px;
+      color:#333;
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:10px;
+      padding:15px;
+      text-align:center;
+      transition:0.3s;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    .card h3{
+      margin:10px 0;
+      color:#222;
+    }
+
+    .price{
+      color:green;
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    .btn{
+      background:#2874f0;
+      color:white;
+      padding:10px 15px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#0d5bd4;
+    }
+
+    /* Footer */
+    footer{
+      background:#172337;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .navbar{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .search-box{
+        width:100%;
+      }
+
+      .hero h1{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">SkyMart</div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search for products...">
+      <button>Search</button>
+    </div>
+
+    <div class="menu">
+      <div>Home</div>
+      <div>Products</div>
+      <div>Cart</div>
+      <div>Login</div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Welcome to SkyMart</h1>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <h2>Trending Products</h2>
+
+    <div class="product-grid">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="">
+        <h3>Running Shoes</h3>
+        <div class="price">₹1999</div>
+        <button class="btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop" alt="">
+        <h3>Smart Phone</h3>
+        <div class="price">₹14999</div>
+        <button class="btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop" alt="">
+        <h3>Smart Watch</h3>
+        <div class="price">₹2999</div>
+        <button class="btn">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop" alt="">
+        <h3>Headphones</h3>
+        <div class="price">₹1299</div>
+        <button class="btn">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 SkyMart. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
